@@ -1,2 +1,4 @@
-# Cracking-HASHES-and-Base64
-🔐 Cracking-HASHES-and-Base64 This repository contains implementations, scripts, and examples for understanding, encoding, decoding, and cracking common hash algorithms and Base64 encoding. It is intended for educational and cybersecurity learning purposes, helping students and enthusiasts explore:  Basics of hashing and Base64 encoding/decoding
+# Cracking-HASHES-and-Base64-
+HASHCAT AND BASE64 to crack hashes and retrieve passwords.
+
+In the repository I am using hashcat to crack a couple of hashes and retrieve their passwords and also decoding base64 encryption. I have attached the hashes and have done a writeup to show you the steps to solve the challenge.
